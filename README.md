@@ -22,13 +22,3 @@ Co-founder @ Instudi
 </br>
 <a href="https://readme-jokes.vercel.app"><img align="center" src="https://readme-jokes.vercel.app/api?theme=random" alt="README Jokes"></a><br>
 <i>Random dev joke for you! (create your own by clicking here ↑)</i>
-
----
-
-<i>Follow me around the web:</i><br>
-
-<a href="https://www.instagram.com/carabelli_21" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://gitlab.com/acaalp.25" target="_blank"><img src="https://img.shields.io/badge/Gitlab-%230A0A0A.svg?&style=flat-square&logo=gitlab&logoColor=white" alt="Gitlab"></a>
-
-
-</div>
